@@ -1299,7 +1299,33 @@ ul {
   }
 
   .hero-float-card {
-    display: none;
+    padding: 10px 14px;
+    border-radius: var(--radius-sm);
+  }
+
+  .hero-float-card .card-icon {
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+    font-size: 0.95rem;
+  }
+
+  .hero-float-card .card-text strong {
+    font-size: 0.75rem;
+  }
+
+  .hero-float-card .card-text span {
+    font-size: 0.65rem;
+  }
+
+  .hero-float-card.card-1 {
+    left: 5px;
+    bottom: 15px;
+  }
+
+  .hero-float-card.card-2 {
+    right: 5px;
+    top: 20px;
   }
 
   .hero-stat .stat-number {
